@@ -1,0 +1,405 @@
+{
+ "source": "Unsplash",
+ "license": "Unsplash License (free commercial use, no attribution required)",
+ "license_url": "https://unsplash.com/license",
+ "downloaded": "2026-11-02",
+ "note": "Stock photos only. Pages label them as stock. Never present them as the business's own studio, staff or work.",
+ "verticals": {
+  "yoga": [
+   {
+    "file": "yoga/yoga-01.jpg",
+    "small": "yoga/yoga-01-sm.jpg",
+    "alt": "Woman performing yoga",
+    "photographer": "danewett",
+    "photographer_url": "https://unsplash.com/@danewett",
+    "image_url": "https://images.unsplash.com/photo-1552196563-55cd4e45efb3"
+   },
+   {
+    "file": "yoga/yoga-02.jpg",
+    "small": "yoga/yoga-02-sm.jpg",
+    "alt": "Modern yoga studio with minimalist decor",
+    "photographer": "erandesign",
+    "photographer_url": "https://unsplash.com/@erandesign",
+    "image_url": "https://images.unsplash.com/photo-1761971975724-31001b4de0bf"
+   },
+   {
+    "file": "yoga/yoga-03.jpg",
+    "small": "yoga/yoga-03-sm.jpg",
+    "alt": "Woman doing yoga on a mat",
+    "photographer": "mainermedia",
+    "photographer_url": "https://unsplash.com/@mainermedia",
+    "image_url": "https://images.unsplash.com/photo-1588286840104-8957b019727f"
+   },
+   {
+    "file": "yoga/yoga-04.jpg",
+    "small": "yoga/yoga-04-sm.jpg",
+    "alt": "Woman stretching her arms",
+    "photographer": "danewett",
+    "photographer_url": "https://unsplash.com/@danewett",
+    "image_url": "https://images.unsplash.com/photo-1552196527-bffef41ef674"
+   },
+   {
+    "file": "yoga/yoga-05.jpg",
+    "small": "yoga/yoga-05-sm.jpg",
+    "alt": "Group yoga class in a studio",
+    "photographer": "jaspindersingh",
+    "photographer_url": "https://unsplash.com/@jaspindersingh",
+    "image_url": "https://images.unsplash.com/photo-1683056255281-e52a141924f0"
+   },
+   {
+    "file": "yoga/yoga-06.jpg",
+    "small": "yoga/yoga-06-sm.jpg",
+    "alt": "Yoga mats laid out in a large room",
+    "photographer": "pukhalskaya_olga",
+    "photographer_url": "https://unsplash.com/@pukhalskaya_olga",
+    "image_url": "https://images.unsplash.com/photo-1687783615494-b4a1f1af8b58"
+   },
+   {
+    "file": "yoga/yoga-07.jpg",
+    "small": "yoga/yoga-07-sm.jpg",
+    "alt": "Yoga mat with two blocks",
+    "photographer": "samsheppardphoto",
+    "photographer_url": "https://unsplash.com/@samsheppardphoto",
+    "image_url": "https://images.unsplash.com/photo-1646239646963-b0b9be56d6b5"
+   },
+   {
+    "file": "yoga/yoga-08.jpg",
+    "small": "yoga/yoga-08-sm.jpg",
+    "alt": "Yoga studio with large windows and natural light",
+    "photographer": "erandesign",
+    "photographer_url": "https://unsplash.com/@erandesign",
+    "image_url": "https://images.unsplash.com/photo-1761971975973-cbb3e59263de"
+   }
+  ],
+  "pilates": [
+   {
+    "file": "pilates/pilates-01.jpg",
+    "small": "pilates/pilates-01-sm.jpg",
+    "alt": "Woman doing pilates on a reformer in a studio",
+    "photographer": "roxanarxx",
+    "photographer_url": "https://unsplash.com/@roxanarxx",
+    "image_url": "https://images.unsplash.com/photo-1747239685045-fcbcf98985db"
+   },
+   {
+    "file": "pilates/pilates-02.jpg",
+    "small": "pilates/pilates-02-sm.jpg",
+    "alt": "Woman on a pilates reformer",
+    "photographer": "roxanarxx",
+    "photographer_url": "https://unsplash.com/@roxanarxx",
+    "image_url": "https://images.unsplash.com/photo-1747240549807-fc3962949818"
+   },
+   {
+    "file": "pilates/pilates-03.jpg",
+    "small": "pilates/pilates-03-sm.jpg",
+    "alt": "Pilates studio with reformer machines",
+    "photographer": "maverickframe",
+    "photographer_url": "https://unsplash.com/@maverickframe",
+    "image_url": "https://images.unsplash.com/photo-1783841193384-4269c68aa050"
+   },
+   {
+    "file": "pilates/pilates-04.jpg",
+    "small": "pilates/pilates-04-sm.jpg",
+    "alt": "Pilates exercise on a reformer",
+    "photographer": "roxanarxx",
+    "photographer_url": "https://unsplash.com/@roxanarxx",
+    "image_url": "https://images.unsplash.com/photo-1747240031720-dced770be260"
+   },
+   {
+    "file": "pilates/pilates-05.jpg",
+    "small": "pilates/pilates-05-sm.jpg",
+    "alt": "Woman exercising on pilates equipment",
+    "photographer": "ahmetkurt",
+    "photographer_url": "https://unsplash.com/@ahmetkurt",
+    "image_url": "https://images.unsplash.com/photo-1717500251741-cdbc93342d5a"
+   },
+   {
+    "file": "pilates/pilates-06.jpg",
+    "small": "pilates/pilates-06-sm.jpg",
+    "alt": "Reformer pilates session",
+    "photographer": "roxanarxx",
+    "photographer_url": "https://unsplash.com/@roxanarxx",
+    "image_url": "https://images.unsplash.com/photo-1747239891485-0f98c4ee9c76"
+   },
+   {
+    "file": "pilates/pilates-07.jpg",
+    "small": "pilates/pilates-07-sm.jpg",
+    "alt": "Pilates studio equipment",
+    "photographer": "ahmetkurt",
+    "photographer_url": "https://unsplash.com/@ahmetkurt",
+    "image_url": "https://images.unsplash.com/photo-1717500252709-05a73fc4f1da"
+   },
+   {
+    "file": "pilates/pilates-08.jpg",
+    "small": "pilates/pilates-08-sm.jpg",
+    "alt": "Mat exercise in a studio",
+    "photographer": "tinorischawy",
+    "photographer_url": "https://unsplash.com/@tinorischawy",
+    "image_url": "https://images.unsplash.com/photo-1678985854460-94df3afe13f4"
+   }
+  ],
+  "gym": [
+   {
+    "file": "gym/gym-01.jpg",
+    "small": "gym/gym-01-sm.jpg",
+    "alt": "Gym floor with machines and weights",
+    "photographer": "weareambitious",
+    "photographer_url": "https://unsplash.com/@weareambitious",
+    "image_url": "https://images.unsplash.com/photo-1689877020200-403d8542d95d"
+   },
+   {
+    "file": "gym/gym-02.jpg",
+    "small": "gym/gym-02-sm.jpg",
+    "alt": "Row of treadmills in a gym",
+    "photographer": "sxoxm",
+    "photographer_url": "https://unsplash.com/@sxoxm",
+    "image_url": "https://images.unsplash.com/photo-1593079831268-3381b0db4a77"
+   },
+   {
+    "file": "gym/gym-03.jpg",
+    "small": "gym/gym-03-sm.jpg",
+    "alt": "Modern gym with large windows",
+    "photographer": "aalolens",
+    "photographer_url": "https://unsplash.com/@aalolens",
+    "image_url": "https://images.unsplash.com/photo-1757924284732-4189190321cf"
+   },
+   {
+    "file": "gym/gym-04.jpg",
+    "small": "gym/gym-04-sm.jpg",
+    "alt": "Kettlebells on a gym floor",
+    "photographer": "weareambitious",
+    "photographer_url": "https://unsplash.com/@weareambitious",
+    "image_url": "https://images.unsplash.com/photo-1597076537061-a6b58163aa45"
+   },
+   {
+    "file": "gym/gym-05.jpg",
+    "small": "gym/gym-05-sm.jpg",
+    "alt": "Gym with exercise equipment",
+    "photographer": "jinishshah_",
+    "photographer_url": "https://unsplash.com/@jinishshah_",
+    "image_url": "https://images.unsplash.com/photo-1671970922029-0430d2ae122c"
+   },
+   {
+    "file": "gym/gym-06.jpg",
+    "small": "gym/gym-06-sm.jpg",
+    "alt": "Gym training area",
+    "photographer": "stroompf",
+    "photographer_url": "https://unsplash.com/@stroompf",
+    "image_url": "https://images.unsplash.com/photo-1651340048650-9bb75627f3de"
+   },
+   {
+    "file": "gym/gym-07.jpg",
+    "small": "gym/gym-07-sm.jpg",
+    "alt": "Gym interior with weight machines",
+    "photographer": "salman_sidheek",
+    "photographer_url": "https://unsplash.com/@salman_sidheek",
+    "image_url": "https://images.unsplash.com/photo-1778828494354-9b717d36dc99"
+   },
+   {
+    "file": "gym/gym-08.jpg",
+    "small": "gym/gym-08-sm.jpg",
+    "alt": "Gym with exercise equipment and city view",
+    "photographer": "aalolens",
+    "photographer_url": "https://unsplash.com/@aalolens",
+    "image_url": "https://images.unsplash.com/photo-1758448756350-3d0eec02ba37"
+   }
+  ],
+  "dance": [
+   {
+    "file": "dance/dance-01.jpg",
+    "small": "dance/dance-01-sm.jpg",
+    "alt": "Group of people dancing",
+    "photographer": "ardianlumi",
+    "photographer_url": "https://unsplash.com/@ardianlumi",
+    "image_url": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e"
+   },
+   {
+    "file": "dance/dance-02.jpg",
+    "small": "dance/dance-02-sm.jpg",
+    "alt": "Dancers practicing near a mirror",
+    "photographer": "dncerullo",
+    "photographer_url": "https://unsplash.com/@dncerullo",
+    "image_url": "https://images.unsplash.com/photo-1524594152303-9fd13543fe6e"
+   },
+   {
+    "file": "dance/dance-03.jpg",
+    "small": "dance/dance-03-sm.jpg",
+    "alt": "Four dancers in motion",
+    "photographer": "ketan_rajput",
+    "photographer_url": "https://unsplash.com/@ketan_rajput",
+    "image_url": "https://images.unsplash.com/photo-1522642888367-8d98750c243c"
+   },
+   {
+    "file": "dance/dance-04.jpg",
+    "small": "dance/dance-04-sm.jpg",
+    "alt": "Dancers performing on stage",
+    "photographer": "samiweisburg",
+    "photographer_url": "https://unsplash.com/@samiweisburg",
+    "image_url": "https://images.unsplash.com/photo-1550026593-cb89847b168d"
+   },
+   {
+    "file": "dance/dance-05.jpg",
+    "small": "dance/dance-05-sm.jpg",
+    "alt": "Dancers in long dresses on stage",
+    "photographer": "kazuo513",
+    "photographer_url": "https://unsplash.com/@kazuo513",
+    "image_url": "https://images.unsplash.com/photo-1787697037355-0916d7a3ae3b"
+   },
+   {
+    "file": "dance/dance-06.jpg",
+    "small": "dance/dance-06-sm.jpg",
+    "alt": "Dancer with arms raised",
+    "photographer": "silverkblack",
+    "photographer_url": "https://unsplash.com/@silverkblack",
+    "image_url": "https://images.unsplash.com/photo-1758876201832-802bc0764768"
+   },
+   {
+    "file": "dance/dance-07.jpg",
+    "small": "dance/dance-07-sm.jpg",
+    "alt": "Group dance class",
+    "photographer": "breakreate",
+    "photographer_url": "https://unsplash.com/@breakreate",
+    "image_url": "https://images.unsplash.com/photo-1588540111535-2b7ef1eb7833"
+   },
+   {
+    "file": "dance/dance-08.jpg",
+    "small": "dance/dance-08-sm.jpg",
+    "alt": "Dancers on a wooden studio floor",
+    "photographer": "kasparseglitis",
+    "photographer_url": "https://unsplash.com/@kasparseglitis",
+    "image_url": "https://images.unsplash.com/photo-1619107372089-9b05ed524774"
+   }
+  ],
+  "spa": [
+   {
+    "file": "spa/spa-01.jpg",
+    "small": "spa/spa-01-sm.jpg",
+    "alt": "Hot stone massage",
+    "photographer": "enginakyurt",
+    "photographer_url": "https://unsplash.com/@enginakyurt",
+    "image_url": "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2"
+   },
+   {
+    "file": "spa/spa-02.jpg",
+    "small": "spa/spa-02-sm.jpg",
+    "alt": "Relaxing massage",
+    "photographer": "caishan119",
+    "photographer_url": "https://unsplash.com/@caishan119",
+    "image_url": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874"
+   },
+   {
+    "file": "spa/spa-03.jpg",
+    "small": "spa/spa-03-sm.jpg",
+    "alt": "Facial mask treatment at a spa",
+    "photographer": "rosarafael",
+    "photographer_url": "https://unsplash.com/@rosarafael",
+    "image_url": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881"
+   },
+   {
+    "file": "spa/spa-04.jpg",
+    "small": "spa/spa-04-sm.jpg",
+    "alt": "Hot stone massage with flowers",
+    "photographer": "enginakyurt",
+    "photographer_url": "https://unsplash.com/@enginakyurt",
+    "image_url": "https://images.unsplash.com/photo-1600334129128-685c5582fd35"
+   },
+   {
+    "file": "spa/spa-05.jpg",
+    "small": "spa/spa-05-sm.jpg",
+    "alt": "Back massage from a therapist",
+    "photographer": "aleromophotography",
+    "photographer_url": "https://unsplash.com/@aleromophotography",
+    "image_url": "https://images.unsplash.com/photo-1591343395082-e120087004b4"
+   },
+   {
+    "file": "spa/spa-06.jpg",
+    "small": "spa/spa-06-sm.jpg",
+    "alt": "Facial massage in a calm room",
+    "photographer": "tinymountain",
+    "photographer_url": "https://unsplash.com/@tinymountain",
+    "image_url": "https://images.unsplash.com/photo-1598901986949-f593ff2a31a6"
+   },
+   {
+    "file": "spa/spa-07.jpg",
+    "small": "spa/spa-07-sm.jpg",
+    "alt": "Skincare bottle with tulips and towels",
+    "photographer": "kmile_ch",
+    "photographer_url": "https://unsplash.com/@kmile_ch",
+    "image_url": "https://images.unsplash.com/photo-1540555700478-4be289fbecef"
+   },
+   {
+    "file": "spa/spa-08.jpg",
+    "small": "spa/spa-08-sm.jpg",
+    "alt": "Massage treatment",
+    "photographer": "rosarafael",
+    "photographer_url": "https://unsplash.com/@rosarafael",
+    "image_url": "https://images.unsplash.com/photo-1570174006382-148305ce4972"
+   }
+  ],
+  "tattoo": [
+   {
+    "file": "tattoo/tattoo-01.jpg",
+    "small": "tattoo/tattoo-01-sm.jpg",
+    "alt": "Tattoo artist at work",
+    "photographer": "kgadia87",
+    "photographer_url": "https://unsplash.com/@kgadia87",
+    "image_url": "https://images.unsplash.com/photo-1552627019-947c3789ffb5"
+   },
+   {
+    "file": "tattoo/tattoo-02.jpg",
+    "small": "tattoo/tattoo-02-sm.jpg",
+    "alt": "Tattoo artist working on a client's arm",
+    "photographer": "bradleyandroos",
+    "photographer_url": "https://unsplash.com/@bradleyandroos",
+    "image_url": "https://images.unsplash.com/photo-1769605767701-6e5a680ef685"
+   },
+   {
+    "file": "tattoo/tattoo-03.jpg",
+    "small": "tattoo/tattoo-03-sm.jpg",
+    "alt": "Close-up of a tattoo in progress",
+    "photographer": "lucaslenzi",
+    "photographer_url": "https://unsplash.com/@lucaslenzi",
+    "image_url": "https://images.unsplash.com/photo-1565058379802-bbe93b2f703a"
+   },
+   {
+    "file": "tattoo/tattoo-04.jpg",
+    "small": "tattoo/tattoo-04-sm.jpg",
+    "alt": "Tattoo designs displayed on a wall",
+    "photographer": "nixiesh",
+    "photographer_url": "https://unsplash.com/@nixiesh",
+    "image_url": "https://images.unsplash.com/photo-1769485016772-c5a4234a6be3"
+   },
+   {
+    "file": "tattoo/tattoo-05.jpg",
+    "small": "tattoo/tattoo-05-sm.jpg",
+    "alt": "Tattoo artist tattooing an arm",
+    "photographer": "seteph",
+    "photographer_url": "https://unsplash.com/@seteph",
+    "image_url": "https://images.unsplash.com/photo-1482329033286-79a3d24413b4"
+   },
+   {
+    "file": "tattoo/tattoo-06.jpg",
+    "small": "tattoo/tattoo-06-sm.jpg",
+    "alt": "Client getting an arm tattoo",
+    "photographer": "yipikai",
+    "photographer_url": "https://unsplash.com/@yipikai",
+    "image_url": "https://images.unsplash.com/photo-1643984920001-dc7b2d197165"
+   },
+   {
+    "file": "tattoo/tattoo-07.jpg",
+    "small": "tattoo/tattoo-07-sm.jpg",
+    "alt": "Floral tattoo in progress",
+    "photographer": "maixentviau",
+    "photographer_url": "https://unsplash.com/@maixentviau",
+    "image_url": "https://images.unsplash.com/photo-1567071208639-716c1009517d"
+   },
+   {
+    "file": "tattoo/tattoo-08.jpg",
+    "small": "tattoo/tattoo-08-sm.jpg",
+    "alt": "Arm tattoo session",
+    "photographer": "grahammansfield1",
+    "photographer_url": "https://unsplash.com/@grahammansfield1",
+    "image_url": "https://images.unsplash.com/photo-1671136880406-1ad617787bf5"
+   }
+  ]
+ }
+}
